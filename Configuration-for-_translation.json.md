@@ -1,4 +1,6 @@
-The translation file is just to be able to change what the bot says in discord and in-game. Note you can not replace the text to the left only replace whats between the "" on the right side.
+The translation file is just to be able to change what the bot says in discord and in-game.
+This is mostly so people that speak other languages can change this english to their language however if you want to word things different you can as well.
+Note you can not replace the text to the left only replace whats between the "" on the right side.
 
 Example of default looks like.
 ```json
