@@ -5,13 +5,13 @@ You only have to change a few things to make the bot work. Follow the install gu
 IE
 ```json
 {
-      "NameTag": "Island", You any name you want to use i prefer map name.
-      "IP": "192.168.1.2", This should be your lan ip if on same network or public ip of the server if rented.
-      "RconPort": 32331, Servers default rcon port normally.
-      "QueryPort": 27015, Server default query port normally.
-      "Password": "BestPasswordEver", This must be the admin password for the serve.
-      "SettingToUse": 1, default setting to use
-      "Active": true This must be true for bot to use the server otherwise it ignores it. Use false for your servers you dont run often like event servers and just switch them to true when your ready to use them again note bot must be rebooted after change.
+      "NameTag": "Island", "You any name you want to use i prefer map name."
+      "IP": "192.168.1.2", "This should be your lan ip if on same network or public ip of the server if rented."
+      "RconPort": 32331, "Servers default rcon port normally."
+      "QueryPort": 27015, "Server default query port normally."
+      "Password": "BestPasswordEver", "This must be the admin password for the server."
+      "SettingToUse": 1, "default setting to use"
+      "Active": true "This must be true for bot to use the server otherwise it ignores it. Use false for your servers you dont run often like event servers and just switch them to true when your ready to use them again note bot must be rebooted after change."
 },
 ```
 3. If you set UseDiscord to false boom you are done start the CrossArkChat.exe up and it will start working. If you have UseDiscord to true then a few more steps are needed.
