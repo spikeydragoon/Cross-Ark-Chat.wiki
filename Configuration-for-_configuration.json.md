@@ -68,7 +68,7 @@ Example of what the default looks like.
   ],
 ```
 
-### For Server Settings
+## For Server Settings
 
 This is how the format looks like for chat.
 ServerTag ServerName ServerPlayerTag playername PlayerChatTag chatmessage ChatTag
@@ -105,7 +105,7 @@ Example of what the default looks like.
   ],
 ```
 
-#### For prefix groups
+## For prefix groups
 
 Note you can have one or more servers in the prefix group list.
 * `ChatPrefix`: Prefix to type before your message in-game if UsePrefixToSendChat is enabled to send to that specific server. Example /island hello island server
@@ -131,7 +131,7 @@ Example of what the default looks like.
   ],
 ```
 
-##### For Tribes
+## For Tribes
 * `TribeId`: is the in-game tribe id.
 * `SettingToUse`: is which settings the tribe should use. Note tribes can share settings if you want.
 * `Active`: is used to tell the bot if the tribe should be used or not. `true` means bot will load it `false` means bot will ignore it.
@@ -152,7 +152,7 @@ Example of what the default looks like.
   ],
 ```
 
-###### For Tribe Settings
+## For Tribe Settings
 * `SettingNumber`: is the setting number so the server knows which one to use for the tribe.
 * `ShowFullTribeLog`: `true` to show the full un-formatted tribe log. Note if you enable them bot will not put the tribe log in a nice embedded message.
 * `ShowTribeName`: `true` to show the tribe name in the tribes own channel.
@@ -185,7 +185,7 @@ Example of what the default looks like.
   ],
 ```
 
-####### For Game Commands
+## For Game Commands
 
 * `Command`: is the in-game prefix used to run the command reply.
 * `Commandreply`: is the reply the bot gives when running the Above command.
@@ -212,7 +212,7 @@ Example of what the default looks like.
   ],
 ```
 
-######## For Custom Tags list
+## For Custom Tags list
 
 You just put all the tags you want the bot to filter out. This is used for plugins/mods that use their own tags in chat. Example is ACM uses ACM[CMD] to tag all of the admin commands.
 When adding your tags make sure you add an extra one for SERVER: yourtag this is due to how it pulls chat from the other servers. Without both it would still send/spam the servers.
@@ -225,7 +225,7 @@ Example of what the default looks like.
   ],
 ```
 
-######### For Rcon Settings
+## For Rcon Settings
 
 BIG WARNING do not change anything in this section unless you fully understand what you are doing. Depending on what you change will break the bot.
 The only reason to change the tags is if your server is set to a different culture. IE fr instead of en. This is due to fr using `Tribu` instead of `Tribe` like in the en version so you would need to change that tag so bot can see it.
@@ -268,7 +268,7 @@ Example of what the default looks like.
   },
 ```
 
-########## For Embedded Tribe log color settings. Note i may have missed some but I have it set up you can add your own.
+## For Embedded Tribe log color settings. Note i may have missed some but I have it set up you can add your own.
 * `LogType`: this is the word the bot will look for to apply colors and ping a discord role.
 * `LogColor`: this is the hex value of the color you want the bot to use for the log type. Note do not put the # from the hex color just the numbers/letters. Example for red its #ff2121 in the config just put ff2121. You can use any online color picker that gives the hex value for that color.
 * `RoleToPing`: this is the discord rolename the bot will ping for the set logtype. Note if you dont want it to ping a role just leave it set to none.
@@ -329,7 +329,7 @@ Example of what the default looks like.
   ],
 ```
 
-########### For Chat settings
+## For Chat settings
 * `UseCustomTags`: `true` to filter the custom tags. `false` to ignore custom tags.
 * `SendChatToServers`: `true` to enable cross ark chat. `false` to turn only cross chat off.
 * `ShowAdminCommands`: tells the bot to either show or hide admin commands. `true` is to show commands and `false` is to hide them.
@@ -351,7 +351,7 @@ Example of what the default looks like.
   },
 ```
 
-############ For Discord Settings.
+## For Discord Settings.
 **DiscordBotSettings**
 * `CommandPrefix`: is the tag you use in discord when sending commands. IE d!help
 * `DiscordBotToken`: is the Discord Bot Token required for the bot to connect to your server.
