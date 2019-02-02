@@ -65,6 +65,7 @@ sudo systemctl start CrossArkChat.service
 
 ### Alternative ways to get CrossArkChat to run on boot on different linux distros
 
+
 **CrossArkChat using /etc/rc.local (Debian etc) or /etc/rc.d/boot.local (RedHat etc)**
 
 1. Open the /etc/rc.local or /etc/rc.d/boot.local
