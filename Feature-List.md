@@ -1,6 +1,6 @@
 # This is a list things the bot can do. Note i may have missed a feature or two but this is the bulk of it that i could remember.
 
-* Talk to any server even if they are not on the same network or in same cluster. (Does require knowing the servers ip, rcon port, query port, and admin password)
+* Talk to any server even if they are not on the same network or in same cluster. (Does require knowing the servers ip, rcon port, query port, and admin password) You can also change how the messages look by adding discord mark downs to them or by changing the settings to do things like hide the server name.
 * Run any rcon command even ones that are added in via Ark api system. (Rcon commands only work from discord)
 * Talk to your servers from discord.
 * Set up discord roles to limit who can use what rcon commands from discord. (Usefull for giving mods some commands without full access)
