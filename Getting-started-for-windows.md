@@ -8,20 +8,19 @@ For tribe logs to work you must enable Server rcon output tribe logs in the serv
 
 ## Installation
 
-1:Download the version of Cross Ark Chat that you want to use.
+1. Download the version of Cross Ark Chat that you want to use.
 
-2:Extract the CrossArkChat.zip to where ever you want the program to run from.
+2. Extract the CrossArkChat.zip to where ever you want the program to run from.
 
-3: If you are linking the bot to your discord server go throught the discord setup first before continuing otherwise skip to step 4.
+3. If you are linking the bot to your discord server go throught the discord setup first before continuing otherwise skip to step 4.
 
-4:Open the folder you extracted CrossArkChat to and in the Config folder you need to configure the programs settings in the `_configuration.json` file.
+4. Open the folder you extracted CrossArkChat to and in the Config folder you need to configure the programs settings in the `_configuration.json` file.
 
-4a:Optionally if you want to setup a badword list or word replacement then configure settings in `_wordfilter.json`.
-If you dont plan to use badword filters then can just ignore this file. Do not delete this file as program wont run if its missing.
+5. If you want to setup a badword list or word replacement then configure settings in `_wordfilter.json`. If you dont plan to use badword filters then can just ignore this file. Do not delete this file as program wont run if its missing.
 
-4b: Optionally if you want to use rcon commands from discord you must set up the role names in `_discordroles.json`.
+6. If you want to use rcon commands from discord you must set up the role names in `_discordroles.json`.
 Role names must be exzactly how they are listed in your discord server settings / role tab. This is case sensitive.
 
-4c: Optionally if you want to use timed rcon commands you must set up the commands in `_timedcommands.json`.
+7. If you want to use timed rcon commands you must set up the commands in `_timedcommands.json`.
 
-5:Launch the CrossArkChat.exe and enjoy. 
+8. Launch the CrossArkChat.exe and enjoy.
