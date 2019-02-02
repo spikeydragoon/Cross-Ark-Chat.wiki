@@ -58,7 +58,7 @@ sudo systemctl enable CrossArkChat.service
 ```
 sudo systemctl daemon-reload
 ```
-8. Run the CrossArkChat service. You can use start, stop, restart or status. You don't have to run it manually again since it's enabled to start on boot.
+8. Run the CrossArkChat service. You can use start, stop, restart or status. You don't have to run it manually again since it's enabled to start on boot. Note before starting make sure you edit the `_configuration.json` file and set up discord if your linking it to the bot.
 ```
 sudo systemctl start CrossArkChat.service
 ```
@@ -77,7 +77,7 @@ sudo nano /etc/rc.local
 /home/<your-username>/CrossArkChat/CrossArkChat
 ```
 3. Press Ctrl + x, y (to save), Enter (to save with the same name).
-4. Run CrossArkChat
+4. Run CrossArkChat Note before starting make sure you edit the `_configuration.json` file and set up discord if your linking it to the bot.
 ```
 cd ~/CrossArkChat ./CrossArkChat &
 ```
@@ -93,7 +93,7 @@ crontab -e
 @reboot /home/<your-username>/CrossArkChat/CrossArkChat
 ```
 3. Press Ctrl + x, y (to save), Enter (to save with the same name)
-4. Run CrossArkChat
+4. Run CrossArkChat Note before starting make sure you edit the `_configuration.json` file and set up discord if your linking it to the bot.
 ```
 cd ~/CrossArkChat ./CrossArkChat &
 ```
