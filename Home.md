@@ -4,6 +4,10 @@ Cross Ark Chat connects all of your Ark Survival Evolved Servers chat together a
 
 This program uses pure Rcon so it can be ran from anywhere however for best performance i would run it from the same pc that is hosting your Ark servers.
 
+If you want to support me you can now do that with the link below.
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QUTMCZQZ2STUU&source=url)
+
 **A few things to check out**
 
 * Read the [CONTRIBUTING.md](https://github.com/spikeydragoon/Cross-Ark-Chat/blob/master/CONTRIBUTING.md) file before submitting a issue.
