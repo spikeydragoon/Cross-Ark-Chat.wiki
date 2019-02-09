@@ -16,6 +16,7 @@ If you want to support me you can now do that with the link below.
 * [FAQ](https://github.com/spikeydragoon/Cross-Ark-Chat/wiki/FAQ)
 * [Feature List](https://github.com/spikeydragoon/Cross-Ark-Chat/wiki/Feature-List)
 * [Screen Shots](https://github.com/spikeydragoon/Cross-Ark-Chat/wiki/ScreenShots)
+* [Command List](https://github.com/spikeydragoon/Cross-Ark-Chat/wiki/Commands)
 
 **Installation**
 * [Windows](https://github.com/spikeydragoon/Cross-Ark-Chat/wiki/Getting-started-for-windows)
