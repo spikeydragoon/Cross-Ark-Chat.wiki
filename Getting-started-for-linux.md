@@ -11,7 +11,7 @@ sudo apt-get install libunwind8
 For RedHat/CentOS
 ```
 sudo yum update
-sudo yum install libunwind libicu
+sudo yum install libunwind libicu nano
 ```
 
 If you get any System.Net.Http.CurlHandler errors you might need to install libcurl3 using the methods above just replace libunwind8 with libcurl3
