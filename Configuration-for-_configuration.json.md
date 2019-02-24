@@ -1,6 +1,6 @@
 # Notice formatting for the config files is important so make sure to keep all formatting the same or you will have problems. At the bottom it will show examples for the configs.
 
-Basic formatting for the config should look like this.
+Basic formatting for the config should look like this. Note make sure to use true/false instead of True/False
 
 ## For Application Settings.
 * `VersionCheckUrl`: This should be left as is. The bot uses this to check if its running the latest version or not.
@@ -9,7 +9,7 @@ Basic formatting for the config should look like this.
 * `LogChat`: `true` for the bot to log chat to the chat log file.
 * `LogAdminCommands`: `true` for the bot to log admin commands to the admin commands log file.
 * `LogTribeLogs`: `true` for the bot to log tribe logs to the tribe logs log file.
-* `UseDiscord`: `True` to use discord `false` to use only rcon. This is for servers who only want cross chat and not discord. 
+* `UseDiscord`: `true` to use discord `false` to use only rcon. This is for servers who only want cross chat and not discord. 
 * `DiscordLogSeverity`: `info` bot uses this to see what type of logging you want for the discord output. For normal use i would leave it set to info but for troubleshooting i would use verbose.
 
 Note there are a few opitions you can set the DiscordLogSeverity to.
