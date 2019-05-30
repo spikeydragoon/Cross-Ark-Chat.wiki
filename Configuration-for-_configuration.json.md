@@ -406,7 +406,9 @@ Example of what the default looks like.
 "DiscordSettings": {
     "DiscordBotSettings": {
       "CommandPrefix": "d!",
-      "DiscordBotToken": "BotToken"
+      "DiscordBotToken": "BotToken",
+      "IgnoreOtherBots": true,
+      "ShowDiscordNickName": true
     },
 
     "ServerChatSettings": {
@@ -674,7 +676,9 @@ Example default config
   "DiscordSettings": {
     "DiscordBotSettings": {
       "CommandPrefix": "d!",
-      "DiscordBotToken": "BotToken"
+      "DiscordBotToken": "BotToken",
+      "IgnoreOtherBots": true,
+      "ShowDiscordNickName": true
     },
 
     "ServerChatSettings": {
