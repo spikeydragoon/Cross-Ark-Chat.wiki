@@ -355,6 +355,8 @@ Example of what the default looks like.
 **DiscordBotSettings**
 * `CommandPrefix`: is the tag you use in discord when sending commands. IE d!help
 * `DiscordBotToken`: is the Discord Bot Token required for the bot to connect to your server.
+* `IgnoreOtherBots`: tells the bot to interact with other discord bots. (Only set this to true if you know what you are doing.)
+* `ShowDiscordNickName`: tells the bot to show the discord nickname or username when sending messages to the servers. `true` to show discord nickname, `false` to show discord username.
 
 **ServerChatSettings**
 * `ChatDiscordChannelID`: is the id of the channel you want the bot to send all the chat messages to and from.
