@@ -43,7 +43,8 @@ Example _discordroles.json
     "ClearChat": "rolename",
     "RebootProgram": "rolename",
     "ServerList": "rolename",
-    "ServerInfo": "rolename"
+    "ServerInfo": "rolename",
+    "ServerBlend": "@everyone"
   }
 }
 ```
