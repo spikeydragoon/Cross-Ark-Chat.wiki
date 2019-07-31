@@ -17,7 +17,7 @@ IE
 3. If you set UseDiscord to false boom you are done start the CrossArkChat.exe up and it will start working. If you have UseDiscord to true then a few more steps are needed.
 4. Go to Discord Settings at bottom and set a discord CommandPrefix or can leave default of d! this is what you type before your command to use rcon and bot commands in discord only.
 5. Set you discordbottoken this should be done if you followed this discord setup if you havent go do that first to see how to do this.
-6. Under ServerChatSettings set the chatdiscordchannelid this is the discord channel all your servers chat will go to using the default settings. Not you should not run commands here make a separate channel for that.
+6. Under ServerChatSettings set the chatdiscordchannelid this is the discord channel all your servers chat will go to using the default settings. Note you should not run commands here make a separate channel for that.
 7. Make sure SendChatToDiscord is set to true then boom your done start the CrossArkChat.exe and watch chat flow to discord.
 
 For more advance settings look at all the Configuration for filename guides this goes over the settings in detail. The above is just a quick start to make chat work on a basic level.
