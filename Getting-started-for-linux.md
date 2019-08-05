@@ -25,7 +25,7 @@ For tribe logs to work you must enable Server rcon output tribe logs in the serv
 1. Download CrossArkChat for linux and transfer it to your linux server via file transfer or however you prefer to move your files to and from your linux server.
 2. Set CrossArkChat directory to your home directory and then change permissions to the executable file.
 ```
-chmod u+x /home/CrossArkChat/CrossArkChat
+chmod u+x /home/<your-username>/CrossArkChat/CrossArkChat
 ```
 3. Create a new systemd service for CrossArkChat
 ```
