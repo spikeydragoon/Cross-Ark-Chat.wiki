@@ -54,7 +54,7 @@ WantedBy=multi-user.target
 ```
 sudo systemctl enable CrossArkChat.service 
 ```
-7. Reload the Systemd Daemon (Do this everything you modify a server file)
+7. Reload the Systemd Daemon (Do this every time you modify a server file)
 ```
 sudo systemctl daemon-reload
 ```
