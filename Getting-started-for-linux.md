@@ -93,8 +93,7 @@ crontab -e
 @reboot /home/<your-username>/CrossArkChat/CrossArkChat
 ```
 3. Press Ctrl + x, y (to save), Enter (to save with the same name)
-4. Run CrossArkChat
-Note: Before starting make sure you edit the `_configuration.json` file and set up discord if your linking it to the bot.
+4. Run CrossArkChat. Note: Before starting make sure you edit the `_configuration.json` file and set up discord if your linking it to the bot.
 ```
 cd ~/CrossArkChat ./CrossArkChat &
 ```
