@@ -95,7 +95,8 @@ crontab -e
 3. Press Ctrl + x, y (to save), Enter (to save with the same name)
 4. Run CrossArkChat. 
 ```
-Note: Before starting make sure you edit the `_configuration.json` file and set up discord if your linking it to the bot.
+Note: Before starting make sure you edit the `_configuration.json` file.
+Set up the discord bot account if you are using the bot with discord.
 ```
 ```
 cd ~/CrossArkChat ./CrossArkChat &
