@@ -70,4 +70,4 @@ Due to rcon commands not really having a lot of information on them and some hav
 
 ## Discord commands
 
-* PurgeMessage - Deletes a set number of discord messages. Max of 100 at a time and it will not delete messages older than 2 weeks. Example `d!purgemessage amounttodelete`
+* Purge - Deletes a set number of discord messages. Max of 100 at a time and it will not delete messages older than 2 weeks. Example `d!purge amounttodelete`
