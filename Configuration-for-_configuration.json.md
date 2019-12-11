@@ -109,7 +109,7 @@ Example of what the default looks like.
 
 Note you can have one or more servers in the prefix group list.
 * `ChatPrefix`: Prefix to type before your message in-game if UsePrefixToSendChat is enabled to send to that specific server. Example /island hello island server
-* `ServerList`: List of servers to send the message to when the prefix is used. Not if you only want it to go to one server only put one server in the list.
+* `ServerList`: List of servers to send the message to when the prefix is used. Note: if you only want it to go to one server only put one server in the list.
 
 Example of what the default looks like.
 ```json
