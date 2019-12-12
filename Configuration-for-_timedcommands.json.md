@@ -1,4 +1,4 @@
-Basic formatting for the config should look like this. If your not using the rcon command timers you can skip this.
+Basic formatting for the config should look like this. If you are not using the rcon command timers you can skip this.
 
 Below are three examples of how you can configure your timers.
 
