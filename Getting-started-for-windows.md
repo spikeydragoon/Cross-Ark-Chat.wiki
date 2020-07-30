@@ -4,7 +4,7 @@ For windows all files should be included so no extra downloads needed.
 
 You must have rcon enabled in the ark server `gameusersettings.ini` file. If using ASM you can just check enable rcon in the administrator section.
 
-For tribe logs to work you must enable Server rcon output tribe logs in the server launcher settings by adding this tag. `-ServerRCONOutputTribeLogs` In ASM you can just check the Server RCON OUTPUT tribe logs option in the Administrator section.
+For tribe logs to work you must enable Server rcon output tribe logs and server game log include tribe logs in the server launcher settings by adding these tag. `-ServerRCONOutputTribeLogs` `-servergamelogincludetribelogs` In ASM you can just check the Server RCON OUTPUT tribe logs option in the Administrator section.
 
 ## Installation
 
