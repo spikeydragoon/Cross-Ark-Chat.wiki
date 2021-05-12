@@ -73,7 +73,7 @@ Below are three examples of how you can configure your timers.
           "Type": "Broadcast"
         },
         {
-          "Command": "wilddinowipe",
+          "Command": "DestroyWildDinos",
           "Type": "Command"
         }
       ],
