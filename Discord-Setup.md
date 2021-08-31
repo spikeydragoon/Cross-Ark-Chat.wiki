@@ -2,10 +2,10 @@
 
 You have to create a discord bot user to get the token and to be able to add the bot to your discord server.
 
-1. You need to go to the Discord Developers section [here](https://discordapp.com/developers/applications) and click `Create an Application`
-2. Now name your bot then hit `Save Changes`. If you want you can provide a picture and you can give your bot a discription that will show up in the bots profile however this is not needed. The name given and picture is what will show up in your discord channel when the bot is online.
+1. You need to go to the Discord Developers section [here](https://discord.com/developers/applications) and click `Create an Application`
+2. Now name your bot then hit `Save Changes`. If you want you can provide a picture and you can give your bot a description that will show up in the bots profile however this is not needed. The name given and picture is what will show up in your discord channel when the bot is online.
 3. On the left Click `Bot` then click `Add bot`. Confirm by clicking `Yes, do it~`
-4. Now you can get your bot's token by using the `click to reveal token` button. Note this is special and shouldnt be shared with anyone. Anyone that has this token can use it to mess with your discord server and bot. If you already gave your token to someone then go back to where it says click to reveal and click `Regenerate`.
+4. Now you can get your bot's token by using the `click to reveal token` button. Note this is special and shouldn't be shared with anyone. Anyone that has this token can use it to mess with your discord server and bot. If you already gave your token to someone then go back to where it says click to reveal and click `Regenerate`.
 5. Paste the bot token in the `_configuration.json` file where it says `DiscordBotToken`
 
 ## Adding the CrossArkChat to discord
@@ -13,10 +13,10 @@ You have to create a discord bot user to get the token and to be able to add the
 
 You now have to add the bot to your discord server and give it permissions.
 
-1. You need to go to the Discord Developers section [here](https://discordapp.com/developers/applications) and click on the bot you created in the steps above.
+1. You need to go to the Discord Developers section [here](https://discord.com/developers/applications) and click on the bot you created in the steps above.
 2. Under General Information copy the Client ID.
-3. In your browser type in `https://discordapp.com/oauth2/authorize?&client_id=YOUR_CLIENT_ID_HERE&scope=bot&permissions=0` Replace where it says You_Client_Id_Here with the Bot Client ID that you copyed above. Example `https://discordapp.com/oauth2/authorize?&client_id=123456789&scope=bot&permissions=0`
-4. Once this page loads up select the server you want to add the bot to. Note you must have the Manage Server permission on the server you are tring to invite the bot to.
+3. In your browser type in `https://discord.com/api/oauth2/authorize?client_id=You_Client_Id_Here&permissions=0&scope=bot` Replace where it says You_Client_Id_Here with the Bot Client ID that you copied above. Example `https://discord.com/api/oauth2/authorize?client_id=123456789&permissions=0&scope=bot`
+4. Once this page loads up select the server you want to add the bot to. Note you must have the Manage Server permission on the server you are trying to invite the bot to.
 5. Click `Authorize`
 
 ### Getting discord channel ids
