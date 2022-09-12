@@ -24,8 +24,8 @@ You now have to add the bot to your discord server and give it permissions.
 You have to enable developer mode in discord user settings to be able to get channel ids.
 
 1. With discord open press the user settings icon (Gear icon at bottom left of discord)
-2. Under App Settings section select the Appearance tab.
-3. Scroll down to the Advance section and next to developer mode press the button to turn it on.
+2. Under App Settings section select the Advancedtab.
+3. Next to developer mode press the button to turn it on.
 4. Press the X to return to your discord server.
 5. Right click a discord channel and select copy id.
 This will put the channel id in your clipboard so you can paste it into the config file. Note you can only paste one channel id at a time.
