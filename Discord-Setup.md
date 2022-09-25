@@ -7,6 +7,9 @@ You have to create a discord bot user to get the token and to be able to add the
 3. On the left Click `Bot` then click `Add bot`. Confirm by clicking `Yes, do it~`
 4. Now you can get your bot's token by using the `click to reveal token` button. Note this is special and shouldn't be shared with anyone. Anyone that has this token can use it to mess with your discord server and bot. If you already gave your token to someone then go back to where it says click to reveal and click `Regenerate`.
 5. Paste the bot token in the `_configuration.json` file where it says `DiscordBotToken`
+6. NEW!!!! Discord now requires you to check the Message content intent option under the bot tab for it to pull in the chat from discord.
+If you do not check that option then it will only be able to pull your discord name and nothing else.
+While not required if you update discord roles often you can check the server members intent and presence intent for the bot to see a role changes faster for rcon commands.
 
 ## Adding the CrossArkChat to discord
 
