@@ -4,13 +4,15 @@ For Ubuntu/Debian
 ```
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install -y curl unzip nano
+sudo apt-get install -y curl unzip nano libunwind8
 ```
 For RedHat/CentOS
 ```
 sudo yum update
-sudo yum install -y curl unzip nano
+sudo yum install -y curl unzip nano libunwind libicu
 ```
+If you get any System.Net.Http.CurlHandler errors you might need to install libcurl3 using the methods above just replace libunwind8 with libcurl4
+
 You must have rcon enabled in the ark server `gameusersettings.ini` file. If using ASM you can just check enable rcon in the administrator section.
 
 For tribe logs to work you must enable Server rcon output tribe logs and server game log include tribe logs in the server launcher settings by adding these tag. `-ServerRCONOutputTribeLogs` `-servergamelogincludetribelogs`
