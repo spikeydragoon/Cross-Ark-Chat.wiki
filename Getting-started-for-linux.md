@@ -2,9 +2,9 @@
 
 For Ubuntu/Debian
 ```
-apt-get update
-apt-get upgrade
-apt-get install -y curl unzip nano
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install -y curl unzip nano
 ```
 For RedHat/CentOS
 ```
@@ -27,13 +27,13 @@ In all commands below when replacing the {Values} make sure you remove the {} as
 cd /tmp
 
 # Download cross ark chat
-curl -L {UrlOfCrossArkChat.zip} -o CrossArkChat.zip
+sudo curl -L {UrlOfCrossArkChat.zip} -o CrossArkChat.zip
 
 # Unzip and put it in the directory you want.
-unzip CrossArkChat.zip -d /home/{YourUsername}/CrossArkChat
+sudo unzip CrossArkChat.zip -d /home/{YourUsername}/CrossArkChat
 
 # Set permissions for executable
-chmod -R u+x /home/{YourUsername}/CrossArkChat
+sudo chmod -R u+x /home/{YourUsername}/CrossArkChat
 
 # Create and edit the service file so CrossArkChat will run in background.
 sudo nano /lib/systemd/system/CrossArkChat.service
