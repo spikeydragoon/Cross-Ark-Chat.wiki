@@ -41,7 +41,7 @@ sudo nano /lib/systemd/system/CrossArkChat.service
 Paste the following content and replace User and Group with your own username
 ```
 [Unit]
-Description=ARK Cross Chat Service
+Description=Cross Ark Chat Service
 [Service]
 Type=simple
 Restart=on-failure
