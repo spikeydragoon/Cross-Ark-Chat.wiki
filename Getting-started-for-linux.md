@@ -33,7 +33,7 @@ curl -L {UrlOfCrossArkChat.zip} -o CrossArkChat.zip
 unzip CrossArkChat.zip -d /home/{YourUsername}/CrossArkChat
 
 # Set permissions for executable
-chmod -R u+x /home/{YourUsername}CrossArkChat
+chmod -R u+x /home/{YourUsername}/CrossArkChat
 
 # Create and edit the service file so CrossArkChat will run in background.
 sudo nano /lib/systemd/system/CrossArkChat.service
