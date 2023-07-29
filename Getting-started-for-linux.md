@@ -11,7 +11,7 @@ For RedHat/CentOS
 sudo yum update
 sudo yum install -y curl unzip nano libunwind libicu
 ```
-If you get any System.Net.Http.CurlHandler errors you might need to install libcurl3 using the methods above just replace libunwind8 with libcurl4
+If you get any System.Net.Http.CurlHandler errors you might need to install libcurl4 using the methods above just replace libunwind8 with libcurl4
 
 You must have rcon enabled in the ark server `gameusersettings.ini` file. If using ASM you can just check enable rcon in the administrator section.
 
