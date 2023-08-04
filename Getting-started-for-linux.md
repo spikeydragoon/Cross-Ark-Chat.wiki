@@ -49,9 +49,9 @@ Restart=on-failure
 RestartSec=5
 StartLimitInterval=60s
 StartLimitBurst=3
-User=<your-username>
-Group=<your-username>
-ExecStart=/home/<your-username>/CrossArkChat/CrossArkChat
+User={YourUsername}
+Group={YourUsername}
+ExecStart=/home/{YourUsername}/CrossArkChat/CrossArkChat
 ExecReload=/bin/kill -s HUP $MAINPID 
 ExecStop=/bin/kill -s TERM $MAINPID 
 [Install]
@@ -69,7 +69,7 @@ Reload the Systemd Daemon (Do this every time you modify a server file)
 ```
 sudo systemctl daemon-reload
 ```
-Before starting make sure you edit the /home/<your-username>/CrossArkChat/Config/_configuration.json file and set up discord if you’re linking it to the bot.
+Before starting make sure you edit the /home/{YourUsername}/CrossArkChat/Config/_configuration.json file and set up discord if you’re linking it to the bot.
 
 Start the CrossArkChat service. You can use start, stop, restart or status. You don't have to run it manually again since it's enabled to start on boot.
 ```
@@ -88,7 +88,7 @@ sudo nano /etc/rc.local
 
 2. Paste the following line at the end of the file and replace with your own username.
 ```
-/home/<your-username>/CrossArkChat/CrossArkChat
+/home/{YourUsername}/CrossArkChat/CrossArkChat
 ```
 
 3. Press Ctrl + x, y (to save), Enter (to save with the same name).
@@ -107,7 +107,7 @@ crontab -e
 
 2. Paste the following line at the end of the file and replace with your own username.
 ```
-@reboot /home/<your-username>/CrossArkChat/CrossArkChat
+@reboot /home/{YourUsername}/CrossArkChat/CrossArkChat
 ```
 
 3. Press Ctrl + x, y (to save), Enter (to save with the same name)
